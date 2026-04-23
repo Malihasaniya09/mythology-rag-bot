@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-classic
+langchain-huggingface
+faiss-cpu
+pypdf
+python-dotenv
+sentence-transformers
+unstructured
+python-docx
+streamlit

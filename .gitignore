@@ -1,0 +1,15 @@
+# Virtual Environment
+venv_rag/
+
+# API Keys and Secrets (CRITICAL)
+.env
+
+# Generated Vector Database
+mythology_db/
+
+# Python Cache files
+__pycache__/
+*.pyc
+
+# VS Code IDE Settings
+.vscode/
